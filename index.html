@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessBand - Your Campus Life, Simplified.</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Font (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        // Custom Tailwind configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            // Using a vibrant blue for that 'tech' feel
+                            primary: '#007AFF', 
+                            light: '#F0F7FF',
+                            dark: '#0056B3',
+                        },
+                        secondary: '#34D399', // A 'go' or 'success' color (eco-friendly)
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Basic styling for antialiased text */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 bg-white/90 backdrop-blur-sm z-50 shadow-sm border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <!-- Logo -->
+            <div class="text-2xl font-bold text-gray-900">
+                <span class="text-brand-primary">Access</span>Band
+            </div>
+            
+            <!-- Nav Links (Desktop) -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#features" class="text-gray-600 hover:text-brand-primary transition-colors">Features</a>
+                <a href="#eco" class="text-gray-600 hover:text-brand-primary transition-colors">Eco-Friendly</a>
+                <a href="#reviews" class="text-gray-600 hover:text-brand-primary transition-colors">Reviews</a>
+                <a href="#founders" class="text-gray-600 hover:text-brand-primary transition-colors">Founders</a>
+                <a href="#investors" class="text-gray-600 hover:text-brand-primary transition-colors">Investors</a>
+            </div>
+            
+            <!-- CTA Button -->
+            <a href="#pre-order" class="bg-brand-primary text-white px-5 py-2 rounded-full font-medium hover:bg-brand-dark transition-colors shadow-md hover:shadow-lg">
+                Pre-Order Now
+            </a>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button class="text-gray-800">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    
+    <!-- Main Content -->
+    <main>
+
+        
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center bg-cover bg-center" style="background-image: url('https://www.mycampusreview.com/images/postgallery/1698305121iimdheradune.jpg');">
+            
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-br from-brand-light/70 via-white/60 to-blue-100/70 backdrop-blur-sm"></div>
+            
+            <div class="container mx-auto px-6 py-24 lg:py-32 grid md:grid-cols-2 gap-12 items-center relative z-10">
+                
+                <!-- Text Content -->
+                <div class="z-10">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight mb-6">
+                        Your Campus Life.
+                        <span class="text-brand-primary">Simplified.</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-gray-600 mb-10 max-w-lg">
+                        The all-in-one smart wristband for students. Access, pay, and connect—all from your wrist.
+                    </p>
+                    <a href="#pre-order" class="inline-block bg-brand-primary text-white px-10 py-4 rounded-full font-semibold text-lg shadow-lg hover:shadow-xl hover:bg-brand-dark transition-all transform hover:scale-105">
+                        Pre-Order Now
+                    </a>
+                </div>
+                
+                <!-- Image Content -->
+                <div class="flex justify-center items-center relative h-full md:h-auto">
+                    
+                    <!-- Hero Image -->
+                    <img src="https://i.ibb.co/B2V40Y97/ACCESS-BAND-1.png" 
+                         alt="AccessBand app showing wallet and access features on a phone held in hand"
+                         class="rounded-2xl shadow-2xl w-full max-w-sm lg:max-w-md z-10"
+                         onerror="this.src='https://placehold.co/500x500/007AFF/FFFFFF?text=AccessBand&font=inter'">
+                    
+                    
+                    <!-- Decorative blurred circles -->
+                    <div class="absolute w-64 h-64 bg-brand-primary/30 rounded-full -top-10 -right-10 blur-2xl"></div>
+                    <div class="absolute w-72 h-72 bg-secondary/30 rounded-full -bottom-20 -left-20 blur-2xl"></div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- "Accepted At" Partner Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h3 class="text-center text-sm font-semibold text-gray-500 uppercase tracking-wider mb-8">
+                    ACCEPTED AT ALL YOUR FAVORITE CAMPUS SPOTS
+                </h3>
+                
+                <!-- Partner Icons/Images -->
+                <div class="flex flex-wrap justify-center items-start gap-x-12 sm:gap-x-16 gap-y-8">
+                    
+                    <!-- Nescafé Item -->
+                    <div class="flex flex-col items-center gap-4 text-center">
+                        <span class="text-2xl font-medium text-gray-400">Nescafé</span>
+                         <img src="https://image-static.collegedunia.com/public/college_data/images/campusimage/25991_cafeteria.webp" 
+                              alt="Campus Cafeteria" 
+                              class="h-24 w-48 object-cover rounded-lg shadow-sm"
+                              onerror="this.src='https://placehold.co/192x96/F3F4F6/9CA3AF?text=Cafeteria&font=inter'">
+                    </div>
+
+                    <!-- Amul Item -->
+                    <div class="flex flex-col items-center gap-4 text-center">
+                        <span class="text-2xl font-medium text-gray-400">Amul</span>
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzG_zbdIpuhpXSVU7geC7qlo-rxUjv-QyTuYQe3Lt8iwd-XtPlr2G_auc5blTs2Ny8yOFzUhgMFCvsXhbocENZSxpX4lYDB4rVHAKcJrab8mu-5C0zQg5RmUgzbjnRvaojmudPnCQ=w243-h203-n-k-no-nu" 
+                             alt="Amul Shop" 
+                             class="h-24 w-48 object-cover rounded-lg shadow-sm"
+                             onerror="this.src='https://placehold.co/192x96/F3F4F6/9CA3AF?text=Amul&font=inter'">
+                    </div>
+
+                    <!-- Mess Item -->
+                    <div class="flex flex-col items-center gap-4 text-center">
+                        <span class="text-2xl font-medium text-gray-400">Mess</span>
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxSBBJd7c1QGYqgQDREQWEV6Y-kIPfkIgwBNqFx5dqwKBiVdnvP-Ujrbp9mf7aCaWszT_fENIYuCT_EzF6OTch0yHUQE_qcZwDdUk56DJKFOdXgUIWfIQIjf90QrrzhB41Yin7EDA=w243-h174-n-k-no-nu" 
+                             alt="Mess Food" 
+                             class="h-24 w-48 object-cover rounded-lg shadow-sm"
+                             onerror="this.src='https://placehold.co/192x96/F3F4F6/9CA3AF?text=Mess&font=inter'">
+                    </div>
+
+                    <!-- Library Item -->
+                    <div class="flex flex-col items-center gap-4 text-center">
+                        <span class="text-2xl font-medium text-gray-400">Library</span>
+                        <img src="https://image-static.collegedunia.com/public/college_data/images/campusimage/25991_Library.webp" 
+                             alt="Library" 
+                             class="h-24 w-48 object-cover rounded-lg shadow-sm"
+                             onerror="this.src='https://placehold.co/192x96/F3F4F6/9CA3AF?text=Library&font=inter'">
+                    </div>
+
+                    <!-- Gate 1 Shop Item -->
+                    <div class="flex flex-col items-center gap-4 text-center">
+                        <span class="text-2xl font-medium text-gray-400">Gate 1 Shop</span>
+                        <img src="https://i.ibb.co/m5ztSHRJ/photo-2025-10-30-01-46-15.jpg" 
+                             alt="Gate 1 Shop" 
+                             class="h-24 w-48 object-cover rounded-lg shadow-sm"
+                             onerror="this.src='https://placehold.co/192x96/F3F4F6/9CA3AF?text=Gate+1+Shop&font=inter'">
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- Features Section -->
+        <section id="features" class="py-24 lg:py-32 bg-gray-50">
+            <div class="container mx-auto px-6">
+                
+                <!-- Section Header -->
+                <div class="text-center mb-16 max-w-3xl mx-auto">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4">
+                        One Band. Zero Hassle.
+                    </h2>
+                    <p class="text-lg text-gray-600">
+                        AccessBand is designed to make your student life seamless. Ditch the wallet and keys. Just tap and go.
+                    </p>
+                </div>
+                
+                
+                <!-- Features Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    
+                    <!-- Feature Card 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <div class="text-brand-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L4.257 18.743c-.364.364-.728.728-1.092 1.092a2 2 0 01-2.828-2.828c.364-.364.728.728 1.092-1.092L7.257 10.26c.364-.364.728-.728 1.092-1.092A6 6 0 0115 7z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">All-in-One Access</h3>
+                        <p class="text-gray-600">
+                            Scan this at the gate instead of the ID card. Issue books at the library. Your ID and keys, now on your wrist.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <div class="text-brand-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Smart Wallet</h3>
+                        <p class="text-gray-600">
+                            Pay for coffee at Nescafé or snacks at Amul. Link your account and just tap to pay. Secure, fast, and cash-free.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <div class="text-brand-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Mobile App Sync</h3>
+                        <p class="text-gray-600">
+                            Instantly top-up your wallet, track spending, and manage access permissions, all from our easy-to-use mobile app.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 4 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <div class="text-brand-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 01.553-.894L9 2m0 18v-8m0 8h10a1 1 0 00.553-.894V5.618a1 1 0 00-.553-.894L15 2m-6 0v8m6-8v8m0-8L9 2"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Lost Band Protection</h3>
+                        <p class="text-gray-600">
+                            Misplaced your band? No problem. Use the 'Find My Band' feature in the app or instantly freeze your wallet and access.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 5 -->
+                    <div id="eco" class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 hover:shadow-xl">
+                        <div class="text-secondary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Eco-Friendly & Reusable</h3>
+                        <p class="text-gray-600">
+                            Stop wasting plastic on new ID cards every year. The AccessBand is durable, reusable, and designed to last.
+                        </p>
+                    </div>
+
+                    <!-- Feature Card 6: Upcoming -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg transition-transform transform hover:scale-105 hover:shadow-xl relative overflow-hidden">
+                        <span class="absolute top-0 right-0 bg-yellow-300 text-yellow-800 text-xs font-semibold px-3 py-1 rounded-bl-lg">UPCOMING</span>
+                        <div class="text-brand-primary mb-4">
+                            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 14l-2 1m0 0l-2-1m2 1v2.5M20 14l-2 1m2-1l-2-1m2 1v2.5M4 7l2 1M4 7l2-1M4 7v2.5M4 14l2 1M4 14l2-1M4 14v2.5M12 7l-2 1m0 0l-2-1m2 1v2.5M12 14l-2 1m0 0l-2-1m2 1v2.5"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-3">Campus Cycle Connect</h3>
+                        <p class="text-gray-600">
+                            Soon, you'll be able to unlock and pay for campus bicycles just by tapping your band.
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Founders Section -->
+        <section id="founders" class="py-24 lg:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <!-- Section Header -->
+                <div class="text-center mb-16 max-w-3xl mx-auto">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4">
+                        Our Founders
+                    </h2>
+                    <p class="text-lg text-gray-600 italic">
+                        "...Pyaar hume kis mod pe le aaya..."
+                    </p>
+                </div>
+
+                <!-- Founders Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Founder Card 1: Yuvraj -->
+                    <div class="text-center">
+                        <img class="w-48 h-48 rounded-full mx-auto shadow-lg mb-4 object-cover" 
+                             src="https://i.ibb.co/b5KCwyYf/Gemini-Generated-Image-jw3xyhjw3xyhjw3x.png" 
+                             alt="Founder Yuvraj"
+                             onerror="this.src='https://placehold.co/192x192/007AFF/FFFFFF?text=Yuvraj&font=inter'">
+                        <h3 class="text-2xl font-semibold text-gray-900">Yuvraj</h3>
+                        <p class="text-gray-600">He always forgets his ID card.</p>
+                    </div>
+                    
+                    <!-- Founder Card 2: Ayush -->
+                    <div class="text-center">
+                        <img class="w-48 h-48 rounded-full mx-auto shadow-lg mb-4 object-cover" 
+                             src="https://i.ibb.co/PzVgfg57/unnamed.jpg" 
+                             alt="Founder Ayush"
+                             onerror="this.src='https://placehold.co/192x192/007AFF/FFFFFF?text=Ayush&font=inter'">
+                        <h3 class="text-2xl font-semibold text-gray-900">Ayush</h3>
+                        <p class="text-gray-600">Iska Nescafé mai udhaari hai.</p>
+                    </div>
+
+                    <!-- Founder Card 3: Narayan -->
+                    <div class="text-center">
+                        <img class="w-48 h-48 rounded-full mx-auto shadow-lg mb-4 object-cover" 
+                             src="https://i.ibb.co/4RfxhXJy/Gemini-Generated-Image-dg3gffdg3gffdg3g.png" 
+                             alt="Founder Narayan"
+                             onerror="this.src='https://placehold.co/192x192/007AFF/FFFFFF?text=Narayan&font=inter'">
+                        <h3 class="text-2xl font-semibold text-gray-900">Narayan</h3>
+                        <p class="text-gray-600">Still trying to find his keys.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investors Section -->
+        <section id="investors" class="py-24 lg:py-32 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <!-- Section Header -->
+                <div class="text-center mb-16 max-w-3xl mx-auto">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4">
+                        Our Investors
+                    </h2>
+                </div>
+
+                <!-- Investor Card -->
+                <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden md:flex">
+                    <div class="md:flex-shrink-0">
+                        <img class="h-48 w-full object-cover md:w-48" 
+                             src="https://i.ibb.co/YBvJsZFR/1662308270889.jpg" 
+                             alt="Prof. Safal Batra"
+                             onerror="this.src='https://placehold.co/192x192/F3F4F6/9CA3AF?text=S.B.&font=inter'">
+                    </div>
+                    <div class="p-8">
+                        <div class="uppercase tracking-wide text-sm text-brand-primary font-semibold">Mentor & Investor</div>
+                        <h3 class="mt-1 text-2xl font-semibold text-gray-900">Prof. Safal Batra</h3>
+                        <p class="mt-4 text-gray-600 text-lg italic leading-relaxed">
+                            "Good strategies are all about being different, and I feel this product is something different."
+                        </D>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="py-24 lg:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <!-- Section Header -->
+                <div class="text-center mb-16 max-w-3xl mx-auto">
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4">
+                        What Our Students Say
+                    </h2>
+                    <p class="text-lg text-gray-600">
+                        Real reviews from real students. No cap.
+                    </p>
+                </div>
+                
+                <!-- Reviews Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                    
+                    <!-- Review 1: Lovlesh Saini -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg transform transition-all hover:shadow-xl hover:scale-[1.02]">
+                        <div class="flex items-center mb-4">
+                            <img class="w-16 h-16 rounded-full object-cover shadow-md" 
+                                 src="https://i.ibb.co/HfgkQfY6/1751818283789.jpg" 
+                                 alt="Lovlesh Saini">
+                            <div class="ml-4">
+                                <h3 class="text-xl font-semibold text-gray-900">Lovlesh Saini</h3>
+                                <p class="text-gray-600">Hostel Block-A2</p>
+                            </div>
+                        </div>
+                        <div class="flex mb-3">
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                            <!-- ... stars ... -->
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                        </div>
+                        <h4 class="text-lg font-semibold text-gray-800 mb-3">"Meri life set kar di bhai!"</h4>
+                        <p class="text-gray-600 italic">
+                            "Pehle, meri life mein do hi tension thi: ID Card baar baar bhool jaana, aur Nescafé mai paisa bhool jaana... Main aadmi hoon ya janitor? Ek jeb mein hostel ki chaabi, dusri jeb mein ID card... crazzzzzzzzzy cheez bana di bhai sab tension khatam"
+                        </p>
+                    </div>
+
+                    <!-- Review 2: Aditya Soni -->
+                    <div class="bg-gray-50 p-8 rounded-2xl shadow-lg transform transition-all hover:shadow-xl hover:scale-[1.02]">
+                        <div class="flex items-center mb-4">
+                            <img class="w-16 h-16 rounded-full object-cover shadow-md" 
+                                 src="https://i.ibb.co/8nZDZJ1v/1753992763954.jpg" 
+                                 alt="Aditya Soni">
+                            <div class="ml-4">
+                                <h3 class="text-xl font-semibold text-gray-900">Aditya Soni</h3>
+                                <p class="text-gray-600">Hostel Block A2</p>
+                            </div>
+                        </div>
+                        <div class="flex mb-3">
+                           <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                           <!-- ... stars ... -->
+                           <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                           <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                           <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                           <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                        </div>
+                        <h4 class="text-lg font-semibold text-gray-800 mb-3">"Pyaar Mujhe Kis Mod Pe Le Aaya..."</h4>
+                        <p class="text-gray-600 italic">
+                            "Pehle main ID card, wallet, hostel ki chaabi... sab alag-alag jeb mein rakhta tha. Full responsible tha. Ab? Ab main bas shorts mein ghoomta hoon meri jeb ab hamesha khaali rehti hai. Tap karke Nescafé. Tap karke entry. Main itna aalsi aur itna khush pehle kabhi nahi tha. 10/10."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400">
+        <div class="container mx-auto px-6 py-16">
+            <div class="grid md:grid-cols-4 lg:grid-cols-5 gap-12">
+                
+                <!-- Footer Logo & Socials -->
+                <div class="md:col-span-2 lg:col-span-2">
+                    <div class="text-2xl font-bold text-white mb-2">
+                        <span class="text-brand-primary">Access</span>Band
+                    </div>
+                    <p class="text-sm max-w-xs mb-4">
+                        Your Campus Life. Simplified.
+                    </p>
+                    <div class="flex space-x-4">
+                        
+                        <a href="#" class="hover:text-white transition-colors">Facebook</a>
+                        <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                        <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+                    </div>
+                </div>
+                
+                <!-- Product Links -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4 uppercase text-sm tracking-wider">Product</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#features" class="hover:text-white transition-colors">Features</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition-colors">Reviews</a></li>
+                        <li><a href="#founders" class="hover:text-white transition-colors">Founders</a></li>
+                        <li><a href="#investors" class="hover:text-white transition-colors">Investors</a></li>
+                        <li><a href="#pre-order" class="hover:text-white transition-colors">Pre-Order</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company Links -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4 uppercase text-sm tracking-wider">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Legal Links -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4 uppercase text-sm tracking-wider">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-sm">&copy; 2025 AccessBand. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
